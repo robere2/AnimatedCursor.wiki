@@ -1,1 +1,1 @@
-Copyright © bugfroggy (Erik Roberts) 2017
+Copyright © bugfroggy 2017
