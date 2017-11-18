@@ -1,5 +1,5 @@
 # Crosshairs
-Download community-made crosshairs here. If you wish to edit in your own creations, feel free to do so as long as you format it properly. Upload your files to Dropbox, Google Drive, Mediafire, or Github.
+Download community-made crosshairs here. If you wish to edit in your own creations, please contact bugfroggy (e.g. create a Github issue, send a Twitter DM, etc) with the .properties file and the .png file.
 
 
 | Download      | Author         | Preview         |
