@@ -1,1 +1,1 @@
-Copyright © bugfroggy 2017 | https://bugg.co/
+Copyright © bugfroggy 2017 |                                    https://bugg.co/
