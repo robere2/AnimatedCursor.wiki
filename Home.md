@@ -1,6 +1,6 @@
 ## About
 
-This mod was designed to allow users to create any crosshair they like without the limitations built into Vanilla Minecraft. Change the size, color, and more with just a few clicks! The mod comes with 8 different crosshairs built in, but you are able to make your own with PNG files and JSON (more on this later!). 
+This mod was designed to allow users to create any crosshair they like without the limitations built into Vanilla Minecraft. Change the size, color, and more with just a few clicks! The mod comes with 8 different crosshairs built in, but you are able to [make your own with PNG files and JSON](https://github.com/bugfroggy/AnimatedCursor/wiki/Making-Your-Own-Crosshair).
 
 ## Getting Started
 
